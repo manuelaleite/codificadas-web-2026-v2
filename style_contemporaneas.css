@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    color: #100409;
+    font-family: "Cabin", sans-serif;
+    font-weight: 400;
+    background-image: url('fundo_tela.png');
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+header {
+    padding: 20px 0;
+    background-color: #fccce9;
+    text-align: center;
+}
+
+header img {
+    width: 500px;
+    height: auto;
+}
+
+nav a {
+    text-decoration: none;
+    color: #f5f1f1;
+    background-color: #679fb6;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 6px 15px;
+    margin: 0 4px;
+    border-radius: 15px;
+}
+
+nav a:hover {
+    color: #100409;
+    background-color: #D96690;
+}
+
+main {
+    margin: 20px;
+}
+
+h1 {
+    color: #D96690;
+    font-size: 2rem;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+#descricao {
+    text-align: center;
+}
+
+section {
+    width: 920px;
+    margin: 0 auto;
+}
+
+article {
+    display: flex;
+    margin: 25px 0;
+    align-items: center;
+    background-color: #f5e8b5;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 6px #888888; 
+}
+
+article img {
+    width: 250px;
+    height: auto;
+    border-radius: 8px;
+    margin-right: 16px;
+}
+
+.infos-pessoa h2 {
+    color: #D96690;
+    margin-bottom: 8px;
+}
+
+.infos-pessoa p {
+    text-align: justify;
+}
+
+.infos-pessoa a {
+    text-decoration: none;
+    color: #f5f1f1;
+    background-color: #D96690;
+    padding: 5px 12px;
+    margin: 3px;
+    border-radius: 15px;
+    font-weight: 500;
+}
+
+.infos-pessoa a:hover{
+    color: #100409;
+    background-color: #679fb6;
+}
+
+footer {
+    background-color: #fccce9;
+    color: #100409;
+    padding: 20px 0px;
+    text-align: center;
+}
+
+footer div {
+    margin-top: 10px;
+}
+
+footer div img {
+    /* Salve icons que tenham proporção 1:1 */
+    width: 24px;
+    height: 24px;
+    margin: 0px 6px;
+}
+
+footer div img:hover {
+    transform: scale(1.1);
+}
+
+/* Estilizações para telas menores: */
+
+@media (max-width: 800px) {
+    header img {
+        width: 100%;
+    }
+
+    article {
+        flex-direction: column;
+    }
+
+    .infos-pessoa {
+        align-items: center;
+    }
+
+    .infos-pessoa img {
+        width: 100%;
+    }
+}
